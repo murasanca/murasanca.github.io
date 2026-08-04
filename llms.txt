@@ -13,6 +13,7 @@
 ## Public Profiles
 
 - 9GAG: https://9gag.murasanca.com/
+- Apple: https://apple.murasanca.com/
 - Discord: https://discord.murasanca.com/
 - Facebook: https://facebook.murasanca.com/
 - GitHub: https://github.murasanca.com/
